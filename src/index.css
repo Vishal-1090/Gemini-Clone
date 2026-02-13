@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hidden {
+  -ms-overflow-style: none; 
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none; 
+}
+
+.scrollbar-hidden {
+  overflow: auto; 
+}
